@@ -9,21 +9,21 @@ export {
     colorBlue,
     COLOR_TRANSPARENT,
     type HeatmapGradientStop,
-} from './HeatmapGradient';
+} from '@mapconductor/js-heatmap';
 
 export {
     type HeatmapPointData,
     createHeatmapPoint,
-} from './HeatmapPoint';
+} from '@mapconductor/js-heatmap';
 
 export {
     HeatmapPointState,
     type HeatmapPointFingerPrint,
-} from './HeatmapPointState';
+} from '@mapconductor/js-heatmap';
 
-export { HeatmapOverlayState } from './HeatmapOverlayState';
+export { HeatmapOverlayState } from '@mapconductor/js-heatmap';
 
-export { HeatmapTileRenderer } from './HeatmapTileRenderer';
+export { HeatmapTileRenderer } from '@mapconductor/js-heatmap';
 
 export {
     HeatmapOverlay,
@@ -32,4 +32,4 @@ export {
     type HeatmapOverlayProps,
     type HeatmapPointProps,
 } from './HeatmapOverlay';
-export { HeatmapCameraController } from './HeatmapCameraController';
+export { HeatmapCameraController } from '@mapconductor/js-heatmap';
