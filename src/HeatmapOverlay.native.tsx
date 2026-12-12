@@ -5,8 +5,10 @@ import {
     useNativeMapExtension,
     type NativeMapExtensionDescriptor,
 } from '@mapconductor/js-sdk-react/native';
-import { HeatmapDefaults } from './HeatmapGradient';
-import type { HeatmapPointState } from './HeatmapPointState';
+import {
+    HeatmapDefaults,
+    type HeatmapPointState,
+} from '@mapconductor/js-heatmap';
 import {
     HeatmapOverlay as WebHeatmapOverlay,
     HeatmapPoint,

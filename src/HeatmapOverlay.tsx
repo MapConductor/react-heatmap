@@ -16,11 +16,14 @@ import {
     type GeoPointInterface,
 } from '@mapconductor/js-sdk-core';
 import { MapContext, RasterLayer, mapContextInternal } from '@mapconductor/js-sdk-react';
-import { HeatmapGradient, HeatmapDefaults } from './HeatmapGradient';
-import { HeatmapTileRenderer } from './HeatmapTileRenderer';
-import { HeatmapPointState } from './HeatmapPointState';
-import type { HeatmapOverlayState } from './HeatmapOverlayState';
-import { HeatmapCameraController } from './HeatmapCameraController';
+import {
+    HeatmapGradient,
+    HeatmapDefaults,
+    HeatmapTileRenderer,
+    HeatmapPointState,
+    HeatmapCameraController,
+    type HeatmapOverlayState,
+} from '@mapconductor/js-heatmap';
 
 // ─── Context ─────────────────────────────────────────────────────────────────
 
